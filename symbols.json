@@ -175,6 +175,67 @@
    "name": "PepsiCo",
    "symbol": "PEP",
    "type": "stock"
+  },
+  {
+   "exchange": "IL",
+   "name": "קסם ETF ממונפת (6D) NASDAQ 100 פי 3 חודשי",
+   "symbol": "1146976",
+   "type": "stock",
+   "manual": true
+  },
+  {
+   "exchange": "IL",
+   "name": "אקונרג'י",
+   "symbol": "ECNR.TA",
+   "type": "stock"
+  },
+  {
+   "exchange": "IL",
+   "name": "מניף",
+   "symbol": "MNIF.TA",
+   "type": "stock"
+  },
+  {
+   "exchange": "IL",
+   "name": "אזורים",
+   "symbol": "AZRM.TA",
+   "type": "stock"
+  },
+  {
+   "exchange": "IL",
+   "name": "ריט אזורים ליוי",
+   "symbol": "AZRT.TA",
+   "type": "stock"
+  },
+  {
+   "exchange": "IL",
+   "name": "מגוריט",
+   "symbol": "MGRT.TA",
+   "type": "stock"
+  },
+  {
+   "exchange": "IL",
+   "name": "לוינסקי עופר",
+   "symbol": "LEOF.TA",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "UiPath",
+   "symbol": "PATH",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Protalix BioTherapeutics",
+   "symbol": "PLX",
+   "type": "stock"
+  },
+  {
+   "exchange": "IL",
+   "name": "מירלנד-ש",
+   "symbol": "MLD-M.TA",
+   "type": "stock"
   }
  ]
 }

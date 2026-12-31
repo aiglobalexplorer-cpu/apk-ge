@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:55:37.497118+00:00",
+ "updated": "2026-12-31T12:10:05.391683+00:00",
  "symbols": [
   {
    "symbol": "AAPL",
@@ -44,7 +44,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 131.6,
+   "last": 131.7,
    "points": 3010,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -56,7 +56,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 75.97,
+   "last": 75.72,
    "points": 3009,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -68,7 +68,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 76.11,
+   "last": 75.94,
    "points": 3016,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -116,7 +116,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "index",
-   "last": 4204.9502,
+   "last": 4186.46,
    "points": 2994,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -128,7 +128,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "index",
-   "last": 4096.77,
+   "last": 4080.6499,
    "points": 3083,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -140,7 +140,7 @@
    "currency": "ILS",
    "exchange": "FX",
    "type": "fx",
-   "last": 3.3546,
+   "last": 3.3642,
    "points": 3901,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -347,6 +347,126 @@
    "last": 138.78,
    "points": 3769,
    "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "1146976",
+   "file": "1146976.json",
+   "name": "קסם ETF ממונפת (6D) NASDAQ 100 פי 3 חודשי",
+   "currency": "ILS",
+   "exchange": "IL",
+   "type": "stock",
+   "last": 296.7,
+   "points": 9,
+   "from": "2026-10-31",
+   "to": "2026-12-31"
+  },
+  {
+   "symbol": "ECNR.TA",
+   "file": "ECNR.TA.json",
+   "name": "אקונרג'י",
+   "currency": "ILS",
+   "exchange": "IL",
+   "type": "stock",
+   "last": 78.57,
+   "points": 1120,
+   "from": "2021-07-14",
+   "to": "2026-12-31"
+  },
+  {
+   "symbol": "MNIF.TA",
+   "file": "MNIF.TA.json",
+   "name": "מניף",
+   "currency": "ILS",
+   "exchange": "IL",
+   "type": "stock",
+   "last": 18.52,
+   "points": 1234,
+   "from": "2020-12-21",
+   "to": "2026-12-31"
+  },
+  {
+   "symbol": "AZRM.TA",
+   "file": "AZRM.TA.json",
+   "name": "אזורים",
+   "currency": "ILS",
+   "exchange": "IL",
+   "type": "stock",
+   "last": 13.1,
+   "points": 3016,
+   "from": "2012-01-04",
+   "to": "2026-12-31"
+  },
+  {
+   "symbol": "AZRT.TA",
+   "file": "AZRT.TA.json",
+   "name": "ריט אזורים ליוי",
+   "currency": "ILS",
+   "exchange": "IL",
+   "type": "stock",
+   "last": 5.618,
+   "points": 1403,
+   "from": "2020-02-10",
+   "to": "2026-12-31"
+  },
+  {
+   "symbol": "MGRT.TA",
+   "file": "MGRT.TA.json",
+   "name": "מגוריט",
+   "currency": "ILS",
+   "exchange": "IL",
+   "type": "stock",
+   "last": 4.71,
+   "points": 2079,
+   "from": "2016-09-26",
+   "to": "2026-12-31"
+  },
+  {
+   "symbol": "LEOF.TA",
+   "file": "LEOF.TA.json",
+   "name": "לוינסקי עופר",
+   "currency": "ILS",
+   "exchange": "IL",
+   "type": "stock",
+   "last": 1.75,
+   "points": 3016,
+   "from": "2012-01-04",
+   "to": "2026-12-31"
+  },
+  {
+   "symbol": "PATH",
+   "file": "PATH.json",
+   "name": "UiPath",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 9.14,
+   "points": 1431,
+   "from": "2021-04-21",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "PLX",
+   "file": "PLX.json",
+   "name": "Protalix BioTherapeutics",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 3.61,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "MLD-M.TA",
+   "file": "MLD-M.TA.json",
+   "name": "מירלנד-ש",
+   "currency": "ILS",
+   "exchange": "IL",
+   "type": "stock",
+   "last": 0.01,
+   "points": 8,
+   "from": "2026-12-21",
    "to": "2026-12-30"
   }
  ]
