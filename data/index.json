@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:15:22.533689+00:00",
+ "updated": "2026-12-31T12:21:41.754269+00:00",
  "symbols": [
   {
    "symbol": "AAPL",
@@ -44,7 +44,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 131.7,
+   "last": 131.6,
    "points": 3010,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -56,7 +56,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 75.74,
+   "last": 75.79,
    "points": 3009,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -68,7 +68,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 75.98,
+   "last": 76.03,
    "points": 3016,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -116,7 +116,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "index",
-   "last": 4188.7202,
+   "last": 4187.3799,
    "points": 2994,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -128,7 +128,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "index",
-   "last": 4081.49,
+   "last": 4080.78,
    "points": 3083,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -140,7 +140,7 @@
    "currency": "ILS",
    "exchange": "FX",
    "type": "fx",
-   "last": 3.3611,
+   "last": 3.3646,
    "points": 3901,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -368,7 +368,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 78.82,
+   "last": 78.92,
    "points": 1120,
    "from": "2021-07-14",
    "to": "2026-12-31"
@@ -380,7 +380,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 18.52,
+   "last": 18.61,
    "points": 1234,
    "from": "2020-12-21",
    "to": "2026-12-31"
@@ -392,7 +392,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 13.07,
+   "last": 13.08,
    "points": 3016,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -404,7 +404,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 5.618,
+   "last": 5.616,
    "points": 1403,
    "from": "2020-02-10",
    "to": "2026-12-31"
@@ -512,10 +512,118 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 1.39,
+   "last": 1.383,
    "points": 3016,
    "from": "2012-01-04",
    "to": "2026-12-31"
+  },
+  {
+   "symbol": "BABA",
+   "file": "BABA.json",
+   "name": "Alibaba",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 81.58,
+   "points": 3088,
+   "from": "2014-09-19",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "INTC",
+   "file": "INTC.json",
+   "name": "Intel",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 56.57,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "PRN",
+   "file": "PRN.json",
+   "name": "Invesco DWA Industrials Momentum ETF",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 195.54,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "IYC",
+   "file": "IYC.json",
+   "name": "iShares U.S. Consumer Discretionary ETF",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 103.27,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "MSCI",
+   "file": "MSCI.json",
+   "name": "MSCI Inc",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 652.18,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "PYPL",
+   "file": "PYPL.json",
+   "name": "PayPal",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 55.84,
+   "points": 2890,
+   "from": "2015-07-06",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "XLRE",
+   "file": "XLRE.json",
+   "name": "Real Estate Select Sector SPDR",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 44.29,
+   "points": 2823,
+   "from": "2015-10-08",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "XRT",
+   "file": "XRT.json",
+   "name": "SPDR S&P Retail ETF",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 83.32,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "SNPS",
+   "file": "SNPS.json",
+   "name": "Synopsys",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 411.41,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
   }
  ]
 }

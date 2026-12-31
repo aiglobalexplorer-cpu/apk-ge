@@ -260,6 +260,60 @@
    "name": "חלל תקשורת",
    "symbol": "SCC.TA",
    "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Alibaba",
+   "symbol": "BABA",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Intel",
+   "symbol": "INTC",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Invesco DWA Industrials Momentum ETF",
+   "symbol": "PRN",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "iShares U.S. Consumer Discretionary ETF",
+   "symbol": "IYC",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "MSCI Inc",
+   "symbol": "MSCI",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "PayPal",
+   "symbol": "PYPL",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Real Estate Select Sector SPDR",
+   "symbol": "XLRE",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "SPDR S&P Retail ETF",
+   "symbol": "XRT",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Synopsys",
+   "symbol": "SNPS",
+   "type": "stock"
   }
  ]
 }
