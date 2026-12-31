@@ -1,0 +1,149 @@
+{
+ "updated": "2026-12-31T07:50:30.855281+00:00",
+ "symbols": [
+  {
+   "symbol": "AAPL",
+   "file": "AAPL.json",
+   "name": "Apple",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 339.98,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "NVDA",
+   "file": "NVDA.json",
+   "name": "NVIDIA",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 136.67,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "MSFT",
+   "file": "MSFT.json",
+   "name": "Microsoft",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 462.17,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "TEVA.TA",
+   "file": "TEVA.TA.json",
+   "name": "טבע",
+   "currency": "ILS",
+   "exchange": "IL",
+   "type": "stock",
+   "last": 131.4,
+   "points": 3008,
+   "from": "2012-01-04",
+   "to": "2026-12-29"
+  },
+  {
+   "symbol": "LUMI.TA",
+   "file": "LUMI.TA.json",
+   "name": "בנק לאומי",
+   "currency": "ILS",
+   "exchange": "IL",
+   "type": "stock",
+   "last": 76.81,
+   "points": 3007,
+   "from": "2012-01-04",
+   "to": "2026-12-29"
+  },
+  {
+   "symbol": "POLI.TA",
+   "file": "POLI.TA.json",
+   "name": "בנק הפועלים",
+   "currency": "ILS",
+   "exchange": "IL",
+   "type": "stock",
+   "last": 77.19,
+   "points": 3014,
+   "from": "2012-01-04",
+   "to": "2026-12-29"
+  },
+  {
+   "symbol": "^GSPC",
+   "file": "_GSPC.json",
+   "name": "S&P 500",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "index",
+   "last": 7331.4399,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "^IXIC",
+   "file": "_IXIC.json",
+   "name": "Nasdaq Composite",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "index",
+   "last": 24729.8203,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "^DJI",
+   "file": "_DJI.json",
+   "name": "Dow Jones",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "index",
+   "last": 49962.5117,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "TA35.TA",
+   "file": "TA35.TA.json",
+   "name": "מדד ת\"א 35",
+   "currency": "ILS",
+   "exchange": "IL",
+   "type": "index",
+   "last": 4231.0698,
+   "points": 2993,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "^TA125.TA",
+   "file": "_TA125.TA.json",
+   "name": "מדד ת\"א 125",
+   "currency": "ILS",
+   "exchange": "IL",
+   "type": "index",
+   "last": 4119.7598,
+   "points": 3082,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "USDILS=X",
+   "file": "USDILS_X.json",
+   "name": "דולר/שקל",
+   "currency": "ILS",
+   "exchange": "FX",
+   "type": "fx",
+   "last": 3.3483,
+   "points": 3901,
+   "from": "2012-01-04",
+   "to": "2026-12-31"
+  }
+ ]
+}

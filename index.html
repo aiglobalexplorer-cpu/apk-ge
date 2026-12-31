@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>תיק ההשקעות שלי</title>
+<meta name="theme-color" content="#0b1220">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg">
+<link rel="apple-touch-icon" href="icons/icon.svg">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="hrow">
+    <h1>📈 תיק ההשקעות שלי</h1>
+    <div class="hactions">
+      <button id="themeBtn" title="כהה/בהיר">🌙</button>
+      <button id="exportBtn" title="ייצוא החזקות">⬇️</button>
+      <label class="filebtn" title="ייבוא החזקות">⬆️<input type="file" id="importFile" accept=".json" hidden></label>
+    </div>
+  </div>
+  <div id="summary" class="summary"></div>
+  <div id="dataMeta" class="meta"></div>
+</header>
+
+<main>
+  <section class="card">
+    <div class="ranges" id="ranges">
+      <button data-r="1m">חודש</button><button data-r="3m">3 ח׳</button>
+      <button data-r="6m">6 ח׳</button><button data-r="ytd">YTD</button>
+      <button data-r="1y" class="on">שנה</button><button data-r="3y">3 ש׳</button>
+      <button data-r="5y">5 ש׳</button><button data-r="max">מקס׳</button>
+      <button data-r="custom">מותאם</button>
+    </div>
+    <div id="customRange" class="customrange" hidden>
+      <label>מ־<input type="date" id="fromDate"></label>
+      <label>עד<input type="date" id="toDate"></label>
+    </div>
+    <div class="bench" id="benchBox"></div>
+    <div class="chartwrap"><canvas id="chart"></canvas><div id="tooltip" hidden></div></div>
+    <div id="legend" class="legend"></div>
+    <p class="note">הגרף מנורמל ל־100 בתחילת הטווח, בשקלים (המרה לפי שער דולר/שקל היסטורי). החזקה נכנסת לחישוב מתאריך הקנייה שלה; המשקל לפי שווי.</p>
+  </section>
+
+  <section class="card">
+    <div class="hrow"><h2>החזקות</h2><button id="addBtn" class="primary">+ הוסף מניה</button></div>
+    <div id="demoBanner" class="demo" hidden>🧪 מוצג תיק דמו. <button id="clearDemo">מחק דמו והתחל ריק</button></div>
+    <div class="tablewrap"><table id="holdingsTable">
+      <thead><tr><th>מניה</th><th>כמות</th><th>שער קנייה</th><th>שער נוכחי</th><th>שווי ₪</th><th>רווח/הפסד</th><th></th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+    <div id="alloc" class="alloc"></div>
+  </section>
+
+  <section class="card">
+    <h2>הוספת סמל לרשימת המעקב</h2>
+    <p class="note">הנתונים נמשכים מ־Yahoo Finance ב־GitHub Actions פעם ביום. סמל חדש צריך להתווסף ל־<code>symbols.json</code> במאגר; הנתונים יגיעו בריצה הבאה. סמל שכבר קיים בנתונים — זמין מיד. מניות ישראליות: סיומת <code>.TA</code> (למשל <code>TEVA.TA</code>).</p>
+    <div id="watchlist" class="watch"></div>
+  </section>
+  <p class="note center">החזקות נשמרות רק במכשיר הזה (localStorage) ולא במאגר הציבורי. גבה עם ייצוא ⬇️. הנתונים מ־Yahoo Finance, לעיון בלבד — לא ייעוץ השקעות.</p>
+</main>
+
+<dialog id="editDialog">
+  <form id="editForm" method="dialog">
+    <h2 id="editTitle">הוספת מניה</h2>
+    <label>סמל (למשל AAPL או TEVA.TA)<input id="fSymbol" list="symbolList" required autocomplete="off"></label>
+    <datalist id="symbolList"></datalist>
+    <label>שם<input id="fName"></label>
+    <div class="grid2">
+      <label>בורסה<select id="fExchange"><option value="US">ארה״ב</option><option value="IL">ישראל</option></select></label>
+      <label>מטבע<select id="fCurrency"><option value="USD">דולר $</option><option value="ILS">שקל ₪</option></select></label>
+    </div>
+    <div class="grid2">
+      <label>כמות<input id="fQty" type="number" step="any" min="0" required></label>
+      <label>שער קנייה<input id="fBuy" type="number" step="any" min="0" required></label>
+    </div>
+    <label>תאריך קנייה<input id="fDate" type="date" required></label>
+    <p id="fWarn" class="warn" hidden></p>
+    <div class="dactions">
+      <button type="button" id="cancelBtn">ביטול</button>
+      <button type="submit" class="primary">שמור</button>
+    </div>
+  </form>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
