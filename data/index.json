@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:33:50.283729+00:00",
+ "updated": "2026-12-31T10:34:55.843770+00:00",
  "symbols": [
   {
    "symbol": "AAPL",
@@ -56,7 +56,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 76.05,
+   "last": 76.07,
    "points": 3009,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -116,7 +116,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "index",
-   "last": 4205.52,
+   "last": 4206.4502,
    "points": 2994,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -128,7 +128,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "index",
-   "last": 4096.75,
+   "last": 4097.7402,
    "points": 3083,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -235,7 +235,7 @@
    "name": "ATF מחקה (4A) אינדקס מניות ארה\"ב Large Cap מומנטום ענפי מנוטרלת מט\"ח",
    "currency": "ILS",
    "exchange": "IL",
-   "type": "fund",
+   "type": "stock",
    "last": 1.8509,
    "points": 4,
    "from": "2026-12-16",
