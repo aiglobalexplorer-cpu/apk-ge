@@ -121,6 +121,60 @@
    "symbol": "5136775",
    "type": "stock",
    "manual": true
+  },
+  {
+   "exchange": "US",
+   "name": "Riot Platforms",
+   "symbol": "RIOT",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Tradeweb Markets",
+   "symbol": "TW",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Axon Enterprise",
+   "symbol": "AXON",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "monday.com",
+   "symbol": "MNDY",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "UnitedHealth Group",
+   "symbol": "UNH",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Datadog",
+   "symbol": "DDOG",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Snowflake",
+   "symbol": "SNOW",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Beamr Imaging",
+   "symbol": "BMR",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "PepsiCo",
+   "symbol": "PEP",
+   "type": "stock"
   }
  ]
 }

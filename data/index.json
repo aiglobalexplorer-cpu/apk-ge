@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:34:55.843770+00:00",
+ "updated": "2026-12-31T10:55:37.497118+00:00",
  "symbols": [
   {
    "symbol": "AAPL",
@@ -56,7 +56,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 76.07,
+   "last": 75.97,
    "points": 3009,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -68,7 +68,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 76.25,
+   "last": 76.11,
    "points": 3016,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -116,7 +116,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "index",
-   "last": 4206.4502,
+   "last": 4204.9502,
    "points": 2994,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -128,7 +128,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "index",
-   "last": 4097.7402,
+   "last": 4096.77,
    "points": 3083,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -140,7 +140,7 @@
    "currency": "ILS",
    "exchange": "FX",
    "type": "fx",
-   "last": 3.354,
+   "last": 3.3546,
    "points": 3901,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -240,6 +240,114 @@
    "points": 4,
    "from": "2026-12-16",
    "to": "2026-12-29"
+  },
+  {
+   "symbol": "RIOT",
+   "file": "RIOT.json",
+   "name": "Riot Platforms",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 17.0,
+   "points": 2704,
+   "from": "2016-03-31",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "TW",
+   "file": "TW.json",
+   "name": "Tradeweb Markets",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 126.63,
+   "points": 1946,
+   "from": "2019-04-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "AXON",
+   "file": "AXON.json",
+   "name": "Axon Enterprise",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 433.06,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "MNDY",
+   "file": "MNDY.json",
+   "name": "monday.com",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 66.15,
+   "points": 1396,
+   "from": "2021-06-10",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "UNH",
+   "file": "UNH.json",
+   "name": "UnitedHealth Group",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 349.5,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "DDOG",
+   "file": "DDOG.json",
+   "name": "Datadog",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 202.44,
+   "points": 1830,
+   "from": "2019-09-19",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "SNOW",
+   "file": "SNOW.json",
+   "name": "Snowflake",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 306.89,
+   "points": 1580,
+   "from": "2020-09-16",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "BMR",
+   "file": "BMR.json",
+   "name": "Beamr Imaging",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 0.7,
+   "points": 964,
+   "from": "2023-02-28",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "PEP",
+   "file": "PEP.json",
+   "name": "PepsiCo",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 138.78,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
   }
  ]
 }
