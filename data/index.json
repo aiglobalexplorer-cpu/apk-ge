@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:21:41.754269+00:00",
+ "updated": "2026-12-31T21:53:01.950841+00:00",
  "symbols": [
   {
    "symbol": "AAPL",
@@ -8,10 +8,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 339.98,
-   "points": 3769,
+   "last": 337.33,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "NVDA",
@@ -20,10 +20,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 136.67,
-   "points": 3769,
+   "last": 134.85,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "MSFT",
@@ -32,10 +32,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 462.17,
-   "points": 3769,
+   "last": 457.31,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "TEVA.TA",
@@ -44,7 +44,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 131.6,
+   "last": 132.1,
    "points": 3010,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -56,7 +56,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 75.79,
+   "last": 76.22,
    "points": 3009,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -68,7 +68,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 76.03,
+   "last": 76.46,
    "points": 3016,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -80,10 +80,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "index",
-   "last": 7331.4399,
-   "points": 3769,
+   "last": 7265.6099,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "^IXIC",
@@ -92,10 +92,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "index",
-   "last": 24729.8203,
-   "points": 3769,
+   "last": 24493.168,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "^DJI",
@@ -104,10 +104,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "index",
-   "last": 49962.5117,
-   "points": 3769,
+   "last": 49520.7812,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "TA35.TA",
@@ -116,7 +116,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "index",
-   "last": 4187.3799,
+   "last": 4197.21,
    "points": 2994,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -128,7 +128,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "index",
-   "last": 4080.78,
+   "last": 4090.8101,
    "points": 3083,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -140,7 +140,7 @@
    "currency": "ILS",
    "exchange": "FX",
    "type": "fx",
-   "last": 3.3646,
+   "last": 3.3796,
    "points": 3901,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -152,10 +152,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 22.73,
-   "points": 1444,
+   "last": 23.39,
+   "points": 1445,
    "from": "2021-04-01",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "SERV",
@@ -164,10 +164,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 2.17,
-   "points": 706,
+   "last": 2.1,
+   "points": 707,
    "from": "2024-03-08",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "PLUG",
@@ -176,10 +176,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 1.06,
-   "points": 3769,
+   "last": 1.04,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "TWST",
@@ -188,10 +188,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 120.2,
-   "points": 2051,
+   "last": 118.5,
+   "points": 2052,
    "from": "2018-10-31",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "FORM",
@@ -200,10 +200,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 71.07,
-   "points": 3769,
+   "last": 69.6,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "COHR",
@@ -212,10 +212,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 244.52,
-   "points": 3769,
+   "last": 239.46,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "RXRX",
@@ -224,10 +224,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 2.93,
-   "points": 1434,
+   "last": 2.875,
+   "points": 1435,
    "from": "2021-04-16",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "5136775",
@@ -249,9 +249,9 @@
    "exchange": "US",
    "type": "stock",
    "last": 17.0,
-   "points": 2704,
+   "points": 2705,
    "from": "2016-03-31",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "TW",
@@ -260,10 +260,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 126.63,
-   "points": 1946,
+   "last": 125.24,
+   "points": 1947,
    "from": "2019-04-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "AXON",
@@ -272,10 +272,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 433.06,
-   "points": 3769,
+   "last": 423.08,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "MNDY",
@@ -284,10 +284,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 66.15,
-   "points": 1396,
+   "last": 68.05,
+   "points": 1397,
    "from": "2021-06-10",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "UNH",
@@ -296,10 +296,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 349.5,
-   "points": 3769,
+   "last": 350.1,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "DDOG",
@@ -308,10 +308,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 202.44,
-   "points": 1830,
+   "last": 200.73,
+   "points": 1831,
    "from": "2019-09-19",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "SNOW",
@@ -320,10 +320,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 306.89,
-   "points": 1580,
+   "last": 312.8,
+   "points": 1581,
    "from": "2020-09-16",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "BMR",
@@ -332,10 +332,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 0.7,
-   "points": 964,
+   "last": 0.7268,
+   "points": 965,
    "from": "2023-02-28",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "PEP",
@@ -344,10 +344,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 138.78,
-   "points": 3769,
+   "last": 139.26,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "1146976",
@@ -368,7 +368,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 78.92,
+   "last": 79.5,
    "points": 1120,
    "from": "2021-07-14",
    "to": "2026-12-31"
@@ -380,7 +380,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 18.61,
+   "last": 19.28,
    "points": 1234,
    "from": "2020-12-21",
    "to": "2026-12-31"
@@ -392,7 +392,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 13.08,
+   "last": 12.9,
    "points": 3016,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -404,7 +404,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 5.616,
+   "last": 5.728,
    "points": 1403,
    "from": "2020-02-10",
    "to": "2026-12-31"
@@ -416,7 +416,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 4.71,
+   "last": 4.75,
    "points": 2079,
    "from": "2016-09-26",
    "to": "2026-12-31"
@@ -428,7 +428,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 1.75,
+   "last": 1.738,
    "points": 3016,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -440,10 +440,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 9.14,
-   "points": 1431,
+   "last": 9.05,
+   "points": 1432,
    "from": "2021-04-21",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "PLX",
@@ -452,10 +452,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 3.61,
-   "points": 3769,
+   "last": 3.53,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "MLD-M.TA",
@@ -476,7 +476,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 4.978,
+   "last": 5.116,
    "points": 1084,
    "from": "2021-09-30",
    "to": "2026-12-31"
@@ -488,10 +488,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 5.9,
-   "points": 2472,
+   "last": 5.66,
+   "points": 2473,
    "from": "2017-03-02",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "ABNB",
@@ -500,10 +500,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 181.71,
-   "points": 1520,
+   "last": 178.1,
+   "points": 1521,
    "from": "2020-12-10",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "SCC.TA",
@@ -512,7 +512,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 1.383,
+   "last": 1.42,
    "points": 3016,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -524,10 +524,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 81.58,
-   "points": 3088,
+   "last": 82.19,
+   "points": 3089,
    "from": "2014-09-19",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "INTC",
@@ -536,10 +536,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 56.57,
-   "points": 3769,
+   "last": 55.52,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "PRN",
@@ -548,10 +548,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 195.54,
-   "points": 3769,
+   "last": 192.5146,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "IYC",
@@ -560,10 +560,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 103.27,
-   "points": 3769,
+   "last": 102.37,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "MSCI",
@@ -572,10 +572,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 652.18,
-   "points": 3769,
+   "last": 648.12,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "PYPL",
@@ -584,10 +584,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 55.84,
-   "points": 2890,
+   "last": 54.48,
+   "points": 2891,
    "from": "2015-07-06",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "XLRE",
@@ -596,10 +596,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 44.29,
-   "points": 2823,
+   "last": 43.7,
+   "points": 2824,
    "from": "2015-10-08",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "XRT",
@@ -608,10 +608,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 83.32,
-   "points": 3769,
+   "last": 82.68,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "SNPS",
@@ -620,10 +620,10 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 411.41,
-   "points": 3769,
+   "last": 405.27,
+   "points": 3770,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   }
  ]
 }
