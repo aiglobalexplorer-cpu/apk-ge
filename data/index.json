@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:50:30.855281+00:00",
+ "updated": "2026-12-31T10:33:50.283729+00:00",
  "symbols": [
   {
    "symbol": "AAPL",
@@ -44,10 +44,10 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 131.4,
-   "points": 3008,
+   "last": 131.6,
+   "points": 3010,
    "from": "2012-01-04",
-   "to": "2026-12-29"
+   "to": "2026-12-31"
   },
   {
    "symbol": "LUMI.TA",
@@ -56,10 +56,10 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 76.81,
-   "points": 3007,
+   "last": 76.05,
+   "points": 3009,
    "from": "2012-01-04",
-   "to": "2026-12-29"
+   "to": "2026-12-31"
   },
   {
    "symbol": "POLI.TA",
@@ -68,10 +68,10 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 77.19,
-   "points": 3014,
+   "last": 76.25,
+   "points": 3016,
    "from": "2012-01-04",
-   "to": "2026-12-29"
+   "to": "2026-12-31"
   },
   {
    "symbol": "^GSPC",
@@ -116,10 +116,10 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "index",
-   "last": 4231.0698,
-   "points": 2993,
+   "last": 4205.52,
+   "points": 2994,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "^TA125.TA",
@@ -128,10 +128,10 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "index",
-   "last": 4119.7598,
-   "points": 3082,
+   "last": 4096.75,
+   "points": 3083,
    "from": "2012-01-04",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "USDILS=X",
@@ -140,10 +140,106 @@
    "currency": "ILS",
    "exchange": "FX",
    "type": "fx",
-   "last": 3.3483,
+   "last": 3.354,
    "points": 3901,
    "from": "2012-01-04",
    "to": "2026-12-31"
+  },
+  {
+   "symbol": "ARQQ",
+   "file": "ARQQ.json",
+   "name": "Arqit Quantum",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 22.73,
+   "points": 1444,
+   "from": "2021-04-01",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "SERV",
+   "file": "SERV.json",
+   "name": "Serve Robotics",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 2.17,
+   "points": 706,
+   "from": "2024-03-08",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "PLUG",
+   "file": "PLUG.json",
+   "name": "Plug Power",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 1.06,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "TWST",
+   "file": "TWST.json",
+   "name": "Twist Bioscience",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 120.2,
+   "points": 2051,
+   "from": "2018-10-31",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "FORM",
+   "file": "FORM.json",
+   "name": "FormFactor",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 71.07,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "COHR",
+   "file": "COHR.json",
+   "name": "Coherent",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 244.52,
+   "points": 3769,
+   "from": "2012-01-04",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "RXRX",
+   "file": "RXRX.json",
+   "name": "Recursion Pharmaceuticals",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 2.93,
+   "points": 1434,
+   "from": "2021-04-16",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "5136775",
+   "file": "5136775.json",
+   "name": "ATF מחקה (4A) אינדקס מניות ארה\"ב Large Cap מומנטום ענפי מנוטרלת מט\"ח",
+   "currency": "ILS",
+   "exchange": "IL",
+   "type": "fund",
+   "last": 1.8509,
+   "points": 4,
+   "from": "2026-12-16",
+   "to": "2026-12-29"
   }
  ]
 }

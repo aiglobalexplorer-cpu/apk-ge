@@ -1,1 +1,126 @@
-{"comment":"רשימת מעקב ציבורית: סמלים בלבד, בלי כמויות/החזקות. הוסף סמל כאן ודחוף — ה-Actions ימשוך נתונים בריצה הבאה.","symbols":[{"exchange":"US","name":"Apple","symbol":"AAPL","type":"stock"},{"exchange":"US","name":"NVIDIA","symbol":"NVDA","type":"stock"},{"exchange":"US","name":"Microsoft","symbol":"MSFT","type":"stock"},{"exchange":"IL","name":"טבע","symbol":"TEVA.TA","type":"stock"},{"exchange":"IL","name":"בנק לאומי","symbol":"LUMI.TA","type":"stock"},{"exchange":"IL","name":"בנק הפועלים","symbol":"POLI.TA","type":"stock"},{"exchange":"US","name":"S&P 500","symbol":"^GSPC","type":"index"},{"exchange":"US","name":"Nasdaq Composite","symbol":"^IXIC","type":"index"},{"exchange":"US","name":"Dow Jones","symbol":"^DJI","type":"index"},{"exchange":"IL","name":"מדד ת\"א 35","symbol":"TA35.TA","type":"index"},{"exchange":"IL","name":"מדד ת\"א 125","symbol":"^TA125.TA","type":"index"},{"exchange":"FX","name":"דולר/שקל","symbol":"USDILS=X","type":"fx"}]}
+{
+ "comment": "רשימת מעקב ציבורית: סמלים בלבד, בלי כמויות/החזקות. הוסף סמל כאן ודחוף — ה-Actions ימשוך נתונים בריצה הבאה.",
+ "symbols": [
+  {
+   "exchange": "US",
+   "name": "Apple",
+   "symbol": "AAPL",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "NVIDIA",
+   "symbol": "NVDA",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Microsoft",
+   "symbol": "MSFT",
+   "type": "stock"
+  },
+  {
+   "exchange": "IL",
+   "name": "טבע",
+   "symbol": "TEVA.TA",
+   "type": "stock"
+  },
+  {
+   "exchange": "IL",
+   "name": "בנק לאומי",
+   "symbol": "LUMI.TA",
+   "type": "stock"
+  },
+  {
+   "exchange": "IL",
+   "name": "בנק הפועלים",
+   "symbol": "POLI.TA",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "S&P 500",
+   "symbol": "^GSPC",
+   "type": "index"
+  },
+  {
+   "exchange": "US",
+   "name": "Nasdaq Composite",
+   "symbol": "^IXIC",
+   "type": "index"
+  },
+  {
+   "exchange": "US",
+   "name": "Dow Jones",
+   "symbol": "^DJI",
+   "type": "index"
+  },
+  {
+   "exchange": "IL",
+   "name": "מדד ת\"א 35",
+   "symbol": "TA35.TA",
+   "type": "index"
+  },
+  {
+   "exchange": "IL",
+   "name": "מדד ת\"א 125",
+   "symbol": "^TA125.TA",
+   "type": "index"
+  },
+  {
+   "exchange": "FX",
+   "name": "דולר/שקל",
+   "symbol": "USDILS=X",
+   "type": "fx"
+  },
+  {
+   "exchange": "US",
+   "name": "Arqit Quantum",
+   "symbol": "ARQQ",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Serve Robotics",
+   "symbol": "SERV",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Plug Power",
+   "symbol": "PLUG",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Twist Bioscience",
+   "symbol": "TWST",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "FormFactor",
+   "symbol": "FORM",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Coherent",
+   "symbol": "COHR",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Recursion Pharmaceuticals",
+   "symbol": "RXRX",
+   "type": "stock"
+  },
+  {
+   "exchange": "IL",
+   "name": "ATF מחקה (4A) אינדקס מניות ארה\"ב Large Cap מומנטום ענפי מנוטרלת מט\"ח",
+   "symbol": "5136775",
+   "type": "fund",
+   "manual": true
+  }
+ ]
+}

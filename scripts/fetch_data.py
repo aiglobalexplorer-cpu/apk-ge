@@ -57,6 +57,23 @@ def main():
     index, ok, fail = [], 0, 0
     for entry in symbols:
         sym = entry["symbol"]
+        if entry.get("manual"):
+            # סדרה ידנית (למשל קרן נאמנות בלי טיקר Yahoo) — שומרים את הקובץ הקיים באינדקס
+            try:
+                with open(os.path.join(DATA, safe_name(sym)), encoding="utf-8") as f:
+                    data = json.load(f)
+                index.append({"symbol": sym, "file": safe_name(sym), "name": data["name"],
+                              "currency": data["currency"], "exchange": entry.get("exchange"),
+                              "type": entry.get("type", "stock"), "last": data["last"],
+                              "points": len(data["points"]),
+                              "from": data["points"][0][0] if data["points"] else None,
+                              "to": data["points"][-1][0] if data["points"] else None})
+                print(f"MANUAL {sym}: {len(data['points'])} points, last={data['last']}")
+                ok += 1
+            except Exception as e:
+                print(f"FAIL manual {sym}: {e}", file=sys.stderr)
+                fail += 1
+            continue
         try:
             data = fetch(sym)
             data.update({k: entry[k] for k in ("exchange", "type") if k in entry})
