@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:10:05.391683+00:00",
+ "updated": "2026-12-31T12:15:22.533689+00:00",
  "symbols": [
   {
    "symbol": "AAPL",
@@ -56,7 +56,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 75.72,
+   "last": 75.74,
    "points": 3009,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -68,7 +68,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 75.94,
+   "last": 75.98,
    "points": 3016,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -116,7 +116,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "index",
-   "last": 4186.46,
+   "last": 4188.7202,
    "points": 2994,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -128,7 +128,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "index",
-   "last": 4080.6499,
+   "last": 4081.49,
    "points": 3083,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -140,7 +140,7 @@
    "currency": "ILS",
    "exchange": "FX",
    "type": "fx",
-   "last": 3.3642,
+   "last": 3.3611,
    "points": 3901,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -368,7 +368,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 78.57,
+   "last": 78.82,
    "points": 1120,
    "from": "2021-07-14",
    "to": "2026-12-31"
@@ -392,7 +392,7 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 13.1,
+   "last": 13.07,
    "points": 3016,
    "from": "2012-01-04",
    "to": "2026-12-31"
@@ -468,6 +468,54 @@
    "points": 8,
    "from": "2026-12-21",
    "to": "2026-12-30"
+  },
+  {
+   "symbol": "BLGO.TA",
+   "file": "BLGO.TA.json",
+   "name": "בוליגו קפיטל",
+   "currency": "ILS",
+   "exchange": "IL",
+   "type": "stock",
+   "last": 4.978,
+   "points": 1084,
+   "from": "2021-09-30",
+   "to": "2026-12-31"
+  },
+  {
+   "symbol": "SNAP",
+   "file": "SNAP.json",
+   "name": "Snap",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 5.9,
+   "points": 2472,
+   "from": "2017-03-02",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "ABNB",
+   "file": "ABNB.json",
+   "name": "Airbnb",
+   "currency": "USD",
+   "exchange": "US",
+   "type": "stock",
+   "last": 181.71,
+   "points": 1520,
+   "from": "2020-12-10",
+   "to": "2026-12-30"
+  },
+  {
+   "symbol": "SCC.TA",
+   "file": "SCC.TA.json",
+   "name": "חלל תקשורת",
+   "currency": "ILS",
+   "exchange": "IL",
+   "type": "stock",
+   "last": 1.39,
+   "points": 3016,
+   "from": "2012-01-04",
+   "to": "2026-12-31"
   }
  ]
 }

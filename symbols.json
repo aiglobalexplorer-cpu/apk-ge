@@ -236,6 +236,30 @@
    "name": "מירלנד-ש",
    "symbol": "MLD-M.TA",
    "type": "stock"
+  },
+  {
+   "exchange": "IL",
+   "name": "בוליגו קפיטל",
+   "symbol": "BLGO.TA",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Snap",
+   "symbol": "SNAP",
+   "type": "stock"
+  },
+  {
+   "exchange": "US",
+   "name": "Airbnb",
+   "symbol": "ABNB",
+   "type": "stock"
+  },
+  {
+   "exchange": "IL",
+   "name": "חלל תקשורת",
+   "symbol": "SCC.TA",
+   "type": "stock"
   }
  ]
 }
