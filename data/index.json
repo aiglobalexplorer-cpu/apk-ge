@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:53:01.950841+00:00",
+ "updated": "2027-01-01T21:52:51.315796+00:00",
  "symbols": [
   {
    "symbol": "AAPL",
@@ -9,8 +9,8 @@
    "exchange": "US",
    "type": "stock",
    "last": 337.33,
-   "points": 3770,
-   "from": "2012-01-04",
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   },
   {
@@ -21,8 +21,8 @@
    "exchange": "US",
    "type": "stock",
    "last": 134.85,
-   "points": 3770,
-   "from": "2012-01-04",
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   },
   {
@@ -33,8 +33,8 @@
    "exchange": "US",
    "type": "stock",
    "last": 457.31,
-   "points": 3770,
-   "from": "2012-01-04",
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   },
   {
@@ -44,10 +44,10 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 132.1,
+   "last": 131.3,
    "points": 3010,
-   "from": "2012-01-04",
-   "to": "2026-12-31"
+   "from": "2012-01-05",
+   "to": "2027-01-01"
   },
   {
    "symbol": "LUMI.TA",
@@ -56,10 +56,10 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 76.22,
+   "last": 78.0,
    "points": 3009,
-   "from": "2012-01-04",
-   "to": "2026-12-31"
+   "from": "2012-01-05",
+   "to": "2027-01-01"
   },
   {
    "symbol": "POLI.TA",
@@ -68,10 +68,10 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 76.46,
+   "last": 79.1,
    "points": 3016,
-   "from": "2012-01-04",
-   "to": "2026-12-31"
+   "from": "2012-01-05",
+   "to": "2027-01-01"
   },
   {
    "symbol": "^GSPC",
@@ -81,8 +81,8 @@
    "exchange": "US",
    "type": "index",
    "last": 7265.6099,
-   "points": 3770,
-   "from": "2012-01-04",
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   },
   {
@@ -92,9 +92,9 @@
    "currency": "USD",
    "exchange": "US",
    "type": "index",
-   "last": 24493.168,
-   "points": 3770,
-   "from": "2012-01-04",
+   "last": 24493.1699,
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   },
   {
@@ -105,8 +105,8 @@
    "exchange": "US",
    "type": "index",
    "last": 49520.7812,
-   "points": 3770,
-   "from": "2012-01-04",
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   },
   {
@@ -116,10 +116,10 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "index",
-   "last": 4197.21,
+   "last": 4193.6001,
    "points": 2994,
-   "from": "2012-01-04",
-   "to": "2026-12-31"
+   "from": "2012-01-05",
+   "to": "2027-01-01"
   },
   {
    "symbol": "^TA125.TA",
@@ -128,10 +128,10 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "index",
-   "last": 4090.8101,
+   "last": 4094.8899,
    "points": 3083,
-   "from": "2012-01-04",
-   "to": "2026-12-31"
+   "from": "2012-01-05",
+   "to": "2027-01-01"
   },
   {
    "symbol": "USDILS=X",
@@ -140,10 +140,10 @@
    "currency": "ILS",
    "exchange": "FX",
    "type": "fx",
-   "last": 3.3796,
+   "last": 3.3722,
    "points": 3901,
-   "from": "2012-01-04",
-   "to": "2026-12-31"
+   "from": "2012-01-05",
+   "to": "2027-01-01"
   },
   {
    "symbol": "ARQQ",
@@ -177,8 +177,8 @@
    "exchange": "US",
    "type": "stock",
    "last": 1.04,
-   "points": 3770,
-   "from": "2012-01-04",
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   },
   {
@@ -201,8 +201,8 @@
    "exchange": "US",
    "type": "stock",
    "last": 69.6,
-   "points": 3770,
-   "from": "2012-01-04",
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   },
   {
@@ -213,8 +213,8 @@
    "exchange": "US",
    "type": "stock",
    "last": 239.46,
-   "points": 3770,
-   "from": "2012-01-04",
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   },
   {
@@ -273,8 +273,8 @@
    "exchange": "US",
    "type": "stock",
    "last": 423.08,
-   "points": 3770,
-   "from": "2012-01-04",
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   },
   {
@@ -297,8 +297,8 @@
    "exchange": "US",
    "type": "stock",
    "last": 350.1,
-   "points": 3770,
-   "from": "2012-01-04",
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   },
   {
@@ -332,7 +332,7 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 0.7268,
+   "last": 0.727,
    "points": 965,
    "from": "2023-02-28",
    "to": "2026-12-31"
@@ -345,8 +345,8 @@
    "exchange": "US",
    "type": "stock",
    "last": 139.26,
-   "points": 3770,
-   "from": "2012-01-04",
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   },
   {
@@ -369,9 +369,9 @@
    "exchange": "IL",
    "type": "stock",
    "last": 79.5,
-   "points": 1120,
+   "points": 1121,
    "from": "2021-07-14",
-   "to": "2026-12-31"
+   "to": "2027-01-01"
   },
   {
    "symbol": "MNIF.TA",
@@ -380,10 +380,10 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 19.28,
-   "points": 1234,
+   "last": 19.67,
+   "points": 1235,
    "from": "2020-12-21",
-   "to": "2026-12-31"
+   "to": "2027-01-01"
   },
   {
    "symbol": "AZRM.TA",
@@ -392,10 +392,10 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 12.9,
+   "last": 13.1,
    "points": 3016,
-   "from": "2012-01-04",
-   "to": "2026-12-31"
+   "from": "2012-01-05",
+   "to": "2027-01-01"
   },
   {
    "symbol": "AZRT.TA",
@@ -404,10 +404,10 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 5.728,
-   "points": 1403,
+   "last": 5.818,
+   "points": 1404,
    "from": "2020-02-10",
-   "to": "2026-12-31"
+   "to": "2027-01-01"
   },
   {
    "symbol": "MGRT.TA",
@@ -416,10 +416,10 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 4.75,
-   "points": 2079,
+   "last": 4.94,
+   "points": 2080,
    "from": "2016-09-26",
-   "to": "2026-12-31"
+   "to": "2027-01-01"
   },
   {
    "symbol": "LEOF.TA",
@@ -428,10 +428,10 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 1.738,
+   "last": 1.959,
    "points": 3016,
-   "from": "2012-01-04",
-   "to": "2026-12-31"
+   "from": "2012-01-05",
+   "to": "2027-01-01"
   },
   {
    "symbol": "PATH",
@@ -453,8 +453,8 @@
    "exchange": "US",
    "type": "stock",
    "last": 3.53,
-   "points": 3770,
-   "from": "2012-01-04",
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   },
   {
@@ -465,9 +465,9 @@
    "exchange": "IL",
    "type": "stock",
    "last": 0.01,
-   "points": 8,
+   "points": 9,
    "from": "2026-12-21",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   {
    "symbol": "BLGO.TA",
@@ -476,10 +476,10 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 5.116,
-   "points": 1084,
+   "last": 5.05,
+   "points": 1085,
    "from": "2021-09-30",
-   "to": "2026-12-31"
+   "to": "2027-01-01"
   },
   {
    "symbol": "SNAP",
@@ -512,10 +512,10 @@
    "currency": "ILS",
    "exchange": "IL",
    "type": "stock",
-   "last": 1.42,
+   "last": 1.445,
    "points": 3016,
-   "from": "2012-01-04",
-   "to": "2026-12-31"
+   "from": "2012-01-05",
+   "to": "2027-01-01"
   },
   {
    "symbol": "BABA",
@@ -537,8 +537,8 @@
    "exchange": "US",
    "type": "stock",
    "last": 55.52,
-   "points": 3770,
-   "from": "2012-01-04",
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   },
   {
@@ -548,9 +548,9 @@
    "currency": "USD",
    "exchange": "US",
    "type": "stock",
-   "last": 192.5146,
-   "points": 3770,
-   "from": "2012-01-04",
+   "last": 192.51,
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   },
   {
@@ -561,8 +561,8 @@
    "exchange": "US",
    "type": "stock",
    "last": 102.37,
-   "points": 3770,
-   "from": "2012-01-04",
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   },
   {
@@ -573,8 +573,8 @@
    "exchange": "US",
    "type": "stock",
    "last": 648.12,
-   "points": 3770,
-   "from": "2012-01-04",
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   },
   {
@@ -609,8 +609,8 @@
    "exchange": "US",
    "type": "stock",
    "last": 82.68,
-   "points": 3770,
-   "from": "2012-01-04",
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   },
   {
@@ -621,8 +621,8 @@
    "exchange": "US",
    "type": "stock",
    "last": 405.27,
-   "points": 3770,
-   "from": "2012-01-04",
+   "points": 3769,
+   "from": "2012-01-05",
    "to": "2026-12-31"
   }
  ]
